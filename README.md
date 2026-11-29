@@ -1,4 +1,4 @@
-Hi, I'm Manolis, an AI engineer based in Amsterdam. I studied applied mathematics in Athens, worked as a data engineer at Accenture for two years, and then did an MSc in Artificial Intelligence at KU Leuven, where my research was on 3D computer vision.
+Hi, I'm Manolis, an AI engineer based in Amsterdam. I studied Applied Mathematics at the National Technical University of Athens, worked as a data engineer at Accenture for two years, and then did an MSc in Artificial Intelligence at KU Leuven, where my research was on 3D computer vision.
 
 **Projects**
 
