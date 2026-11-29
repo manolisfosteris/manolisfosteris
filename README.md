@@ -1,4 +1,8 @@
-Hi, I'm Manolis, an AI engineer based in Amsterdam. I studied Applied Mathematics at the National Technical University of Athens, worked as a data engineer at Accenture for two years, and then did an MSc in Artificial Intelligence at KU Leuven, where my research was on 3D computer vision.
+### Hi, I'm Manolis 👋
+
+I'm an AI engineer based in Amsterdam, working on computer vision and speech recognition.
+
+I studied Applied Mathematics at the National Technical University of Athens, worked as a data engineer at Accenture for two years, and then did an MSc in Artificial Intelligence at KU Leuven, where my research was on 3D computer vision.
 
 **Projects**
 
@@ -7,5 +11,5 @@ Hi, I'm Manolis, an AI engineer based in Amsterdam. I studied Applied Mathematic
 
 **Links**
 
-- [LinkedIn](https://www.linkedin.com/in/manolis-fosteris)
-- [Hugging Face](https://huggingface.co/manolisfosteris)
+- LinkedIn: [in/manolis-fosteris](https://www.linkedin.com/in/manolis-fosteris)
+- Hugging Face: [manolisfosteris](https://huggingface.co/manolisfosteris)
